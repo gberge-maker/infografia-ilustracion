@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Ilustración en España - Georgina Via</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap');
+        
+        /* ALTA VISIBILIDAD PARA EL AULA */
+        html {
+            font-size: 22px; 
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Libre+Baskerville', serif;
+        }
+
+        .seccion-oscura {
+            background-color: #0f172a;
+            color: #f1f5f9;
+        }
+
+        .tarjeta-estudio {
+            background: white;
+            border: 2px solid #e2e8f0;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        .cita-literaria {
+            border-left: 10px solid #d97706;
+            background-color: #ffffff;
+            padding: 1.5rem 2rem;
+            font-style: italic;
+            border-radius: 0 1rem 1rem 0;
+            line-height: 1.6;
+        }
+
+        .lema-destacado {
+            background-color: #fef3c7;
+            border: 2px dashed #d97706;
+            padding: 1.5rem;
+            border-radius: 1rem;
+            font-weight: 700;
+            color: #92400e;
+            margin-top: 1rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Encabezado con título blanco visible -->
+    <header class="seccion-oscura py-12 px-6 text-center border-b-8 border-amber-600 shadow-xl">
+        <h1 class="text-5xl md:text-7xl font-bold mb-4 text-white">La Ilustración en España</h1>
+        <p class="max-w-4xl mx-auto text-slate-300 italic text-2xl md:text-3xl leading-relaxed text-center">
+            El Siglo de las Luces: Razón, Reforma y Progreso.
+        </p>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-10 space-y-12">
+
+        <!-- Contexto Histórico: Carlos III y Lema -->
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <h2 class="text-4xl font-bold border-b-4 border-amber-600 pb-2 inline-block text-slate-900">Contexto de reforma</h2>
+                <p class="text-slate-700 text-2xl leading-relaxed">
+                    Bajo el reinado de <strong>Carlos III</strong>, el monarca más representativo, España vive su modernización a través del <strong>Despotismo Ilustrado</strong>.
+                </p>
+                <div class="lema-destacado text-2xl shadow-sm">
+                    "Todo para el pueblo, pero sin el pueblo"
+                </div>
+            </div>
+            <div class="bg-slate-100 p-8 rounded-3xl border-2 border-slate-200 shadow-inner">
+                <h3 class="text-3xl font-bold mb-6 text-center text-slate-800 uppercase tracking-tighter">Pilares del Siglo XVIII</h3>
+                <ul class="text-xl space-y-4 text-slate-700">
+                    <li class="flex items-center gap-4"><span class="text-amber-600 text-2xl">●</span> <span><strong>Racionalismo:</strong> La razón contra la ignorancia.</span></li>
+                    <li class="flex items-center gap-4"><span class="text-amber-600 text-2xl">●</span> <span><strong>Didactismo:</strong> El arte debe enseñar y ser útil.</span></li>
+                    <li class="flex items-center gap-4"><span class="text-amber-600 text-2xl">●</span> <span><strong>Neoclasicismo:</strong> Respeto a las normas clásicas.</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- El Pensamiento y el Ensayo -->
+        <section class="space-y-8">
+            <h2 class="text-4xl font-bold text-center text-slate-900">El Pensamiento y el Ensayo</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="tarjeta-estudio p-8 rounded-3xl space-y-4">
+                    <h3 class="text-3xl font-bold text-slate-900 text-center">Benito J. Feijoo</h3>
+                    <p class="text-xl text-slate-600 leading-relaxed text-center">Iniciador del ensayo en España. Lucha contra las supersticiones mediante la crítica racional.</p>
+                    <p class="text-2xl font-bold italic border-t pt-4 text-blue-900 text-center">Teatro crítico universal</p>
+                </div>
+                <div class="tarjeta-estudio p-8 rounded-3xl space-y-4">
+                    <h3 class="text-3xl font-bold text-slate-900 text-center">G. M. de Jovellanos</h3>
+                    <p class="text-xl text-slate-600 leading-relaxed text-center">Representante del reformismo. Busca el progreso nacional mediante la educación y la economía.</p>
+                    <p class="text-2xl font-bold italic border-t pt-4 text-blue-900 text-center">Informe sobre la ley agraria</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- José Cadalso: Cartas Marruecas -->
+        <section class="seccion-oscura rounded-[3rem] p-12 shadow-2xl border-l-[12px] border-amber-600">
+            <div class="space-y-8 text-center">
+                <h2 class="text-4xl font-bold text-amber-500 text-center">Las Cartas Marruecas</h2>
+                <p class="text-2xl text-slate-200 max-w-5xl mx-auto leading-relaxed text-center">
+                    José Cadalso analiza la realidad española mediante el diálogo entre tres personajes con miradas complementarias.
+                </p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
+                    <div class="p-6 bg-slate-800 rounded-2xl border border-slate-700">
+                        <h4 class="text-3xl font-bold text-white font-serif">Gazel</h4>
+                        <p class="text-base text-amber-400 font-bold uppercase tracking-widest">Viajero Marroquí</p>
+                    </div>
+                    <div class="p-6 bg-slate-800 rounded-2xl border border-slate-700">
+                        <h4 class="text-3xl font-bold text-white font-serif">Ben-Beley</h4>
+                        <p class="text-base text-amber-400 font-bold uppercase tracking-widest">Sabio Anciano</p>
+                    </div>
+                    <div class="p-6 bg-amber-700 rounded-2xl shadow-xl border-2 border-amber-500">
+                        <h4 class="text-3xl font-bold text-white font-serif">Nuño Núñez</h4>
+                        <p class="text-base text-amber-100 font-bold uppercase tracking-widest">Guía Español</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Teatro -->
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <div class="space-y-6">
+                <h2 class="text-4xl font-bold border-b-2 border-slate-200 pb-2 text-slate-900">El teatro neoclásico</h2>
+                <p class="text-slate-700 text-xl leading-relaxed">
+                    Moratín aplica la <strong>regla de las tres unidades</strong> para crear comedias verosímiles con finalidad moral.
+                </p>
+                <div class="p-8 bg-white border-2 border-slate-100 rounded-2xl shadow-lg text-center">
+                    <h4 class="text-2xl font-bold italic">El sí de las niñas</h4>
+                    <p class="text-xl text-slate-600 mt-2">Defensa de la libertad individual de las jóvenes frente a los matrimonios concertados.</p>
+                </div>
+            </div>
+            <div class="bg-slate-900 text-white p-10 rounded-3xl flex flex-col justify-center border-t-8 border-amber-600 shadow-xl">
+                <h3 class="text-2xl font-bold text-amber-500 text-center mb-6 uppercase tracking-widest">Las Tres Unidades</h3>
+                <div class="grid grid-cols-3 gap-4 text-center text-sm">
+                    <div class="bg-slate-800 p-4 rounded-xl">⏱ <br><strong>Tiempo</strong><br>Máx. 24h</div>
+                    <div class="bg-slate-800 p-4 rounded-xl">📍 <br><strong>Lugar</strong><br>Escenario único</div>
+                    <div class="bg-slate-800 p-4 rounded-xl">🎬 <br><strong>Acción</strong><br>Trama única</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Poesía: Fragmentos literarios completos -->
+        <section class="space-y-12">
+            <h2 class="text-4xl font-bold text-center text-slate-900">Lírica y Fábulas</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                <div class="cita-literaria shadow-lg border-2 border-slate-50">
+                    <p class="text-sm font-bold text-amber-700 uppercase mb-4 tracking-widest">Lírica Anacreóntica</p>
+                    <p class="text-2xl text-slate-800 leading-snug mb-4">
+                        "Si de mi baja lira<br>
+                        tanto pudiese el son, que en un momento<br>
+                        aplacase la ira<br>
+                        del animoso viento,<br>
+                        y la furia del mar y el movimiento..."
+                    </p>
+                    <p class="text-base font-bold text-slate-500 text-right">— Juan Meléndez Valdés</p>
+                </div>
+                <div class="cita-literaria shadow-lg border-2 border-slate-50">
+                    <p class="text-sm font-bold text-amber-700 uppercase mb-4 tracking-widest">Fábula Moral</p>
+                    <p class="text-2xl text-slate-800 leading-snug mb-4">
+                        "A un panal de rica miel<br>
+                        dos mil moscas acudieron,<br>
+                        que por golosas murieron<br>
+                        presas de patas en él.<br>
+                        Así, si bien se examina,<br>
+                        los humanos corazones<br>
+                        perecen en las prisiones<br>
+                        de la vana golosina."
+                    </p>
+                    <p class="text-base font-bold text-slate-500 text-right">— Félix María de Samaniego</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Prerromanticismo -->
+        <section class="p-12 seccion-oscura rounded-[3rem] border-t-8 border-amber-600 text-center shadow-2xl">
+            <h2 class="text-4xl font-bold text-amber-500 mb-4 text-center">Noches lúgubres</h2>
+            <p class="text-2xl text-slate-300 italic max-w-5xl mx-auto leading-relaxed text-center">
+                Obra fundamental de José Cadalso que marca el preludio al Romanticismo. Se aleja de la razón para abrazar la melancolía, el escenario nocturno y el sentimiento desbordado.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Pie de página (Nombre Pequeño y Creative Commons) -->
+    <footer class="py-12 text-center border-t-2 border-slate-200 bg-white">
+        <div class="text-slate-400 text-sm mb-6 uppercase tracking-widest font-bold">
+            <p>Literatura de la Ilustración Española • Bachillerato</p>
+        </div>
+        
+        <div class="text-slate-500 text-sm">
+            <p class="mb-2 italic font-medium">Trabajo realizado por <span class="font-bold text-slate-700">Georgina Via</span></p>
+            <div class="flex items-center justify-center gap-2 opacity-60">
+                <span class="font-bold border border-slate-300 px-2 py-0.5 rounded text-xs tracking-tighter">CC BY-NC-SA 4.0</span>
+                <span>•</span>
+                <span class="text-xs uppercase font-bold">Creative Commons</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
